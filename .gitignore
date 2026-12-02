@@ -1,0 +1,16 @@
+# 归档产物（含报纸版面 PDF，绝不入库）
+epaper/
+_probe/
+pdf/
+*.pdf
+*.part
+
+# 依赖与缓存
+node_modules/
+__pycache__/
+.DS_Store
+Thumbs.db
+
+# 本地临时
+*.log
+.tmp/
